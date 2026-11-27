@@ -19,6 +19,8 @@ npm run build
 npm start
 ```
 
+If PowerShell blocks `npm.ps1` due to its execution policy, use `npm.cmd` in place of `npm` in these commands.
+
 Open **http://localhost:3000**. The server serves the production build and supports refreshing any of the application routes. MongoDB collections and indexes are created automatically; no seed data or manual database setup is needed.
 
 The committed `.env` contains the local-only settings:
